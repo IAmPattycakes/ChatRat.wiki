@@ -7,9 +7,16 @@ You will need a Windows or Linux computer, with at least like 50MB of disk space
 ## Setting up your environment
 All you need is a folder with the executable in it, as well as a `settings.json` in there. There is an example settings.json you can download from the repository and change the settings to be appropriate. Proper input for the settings file can be seen in the settings wiki (when it gets set up)
 To get the executable all you need to do is download the proper one for the system you are using from one of the releases on the homepage. 
-{github_release_location.png}
-{github_release_asset_location.png}
-{github_release_assets.png}
+
+First click on the releases page for the project
+![location of releases on the github repo page](https://github.com/IAmPattycakes/ChatRat/blob/master/.wiki/images/github_release_location.png)
+
+Then click to open the assets for the release. 
+![Where to click for the asset files](https://github.com/IAmPattycakes/ChatRat/blob/master/.wiki/images/github_release_asset_location.png)
+
+Click the files you need to download them. 
+![A list of the assets for a release](https://github.com/IAmPattycakes/ChatRat/blob/master/.wiki/images/github_release_assets.png)
+If you are on Windows, download the windows version. If you're on linux you can find out by typing `uname -m` into a console. If it's x86_64, download the x86 package. If it's aarch64 download the arm64 package. If it's something else like armv7l download the arm package. 
 
 ## Getting the oauth code
 What I've found as the easiest way to get an IRC code is to just go to https://twitchapps.com/tmi/ and connect the account there. Hit the big button, click the twitch authorize button, and you have an oauth code you can copy/paste. **DO NOT SHARE THIS CODE WITH ANYONE YOU DON'T TRUST WITH FULL ACCESS TO THE ACCOUNT.** You can save it somewhere, or just put it in your settings file like in the step below. You can get the code at any point again from that website, so it's not too big of a deal if the tab gets closed or whatever. 
